@@ -1,10 +1,9 @@
-
 {
   "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
   "sites": [
     {
       "key": "bili_xiqu",
-      "name": "戏曲（B站）",
+      "name": "戏曲大全",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
@@ -12,7 +11,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": {
-        "json": "https://raw.githubusercontent.com/MemoryCollection/IPTV/main/api/json/bili.json",
+        "json": "https://raw.githubusercontent.com/womomo8/IPTV-Auto/main/bili-xiqu.json",
         "type": "戏曲",
         "cookie": ""
       }
