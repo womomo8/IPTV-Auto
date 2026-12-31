@@ -1,0 +1,89 @@
+#EXTM3U
+# Playlist: 国际知名新闻与体育频道精选
+# 说明：新闻区为公开直播流候选；已收录不等于已在用户电视盒子上实测通过。
+# 付费体育频道不使用来源不明的盗播地址；获得合法订阅直连地址后再加入播放条目。
+
+# =========================
+# 新闻
+# =========================
+
+#EXTINF:-1 group-title="新闻",France 24 English（法国）
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
+
+#EXTINF:-1 group-title="新闻",France 24 French（法国）
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_900.m3u8
+
+#EXTINF:-1 group-title="新闻",France 24 Español（法国）
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_2300.m3u8
+
+#EXTINF:-1 group-title="新闻",France 24 Arabic（法国）
+https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8
+
+#EXTINF:-1 group-title="新闻",DW News English（德国）
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 group-title="新闻",DW Español（德国）
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+
+#EXTINF:-1 group-title="新闻",Al Jazeera English（卡塔尔）
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+#EXTINF:-1 group-title="新闻",ABC News Live（美国）
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnews/master.m3u8
+
+#EXTINF:-1 group-title="新闻",ABC News Australia（澳大利亚）
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+
+#EXTINF:-1 group-title="新闻",CBS News 24/7（美国）
+https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8
+
+#EXTINF:-1 group-title="新闻",Bloomberg Television（美国）
+https://bloomberg.com/media-manifest/streams/us.m3u8
+
+#EXTINF:-1 group-title="新闻",Euronews English（欧洲）
+https://rakuten-euronews-1-gb.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 group-title="新闻",CGTN（中国）
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+
+#EXTINF:-1 group-title="新闻",TRT World（土耳其）
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+
+
+# =========================
+# 体育
+# =========================
+# 以下频道为本清单必须保留的目标频道。
+# 目前未加入未经授权或来源不明的直播地址。
+# 需要对应电视运营商/官方订阅提供的合法播放地址后，才能成为可播放条目。
+
+# ESPN（美国）
+# ESPN 2（美国）
+# ESPN 3（美国）
+
+# Eurosport 1（欧洲）
+# Eurosport 2（欧洲）
+
+# beIN SPORTS（卡塔尔／国际）
+
+# Sky Sports Main Event（英国）
+# Sky Sports Premier League（英国）
+# Sky Sports Football（英国）
+# Sky Sports F1（英国）
+# Sky Sports Cricket（英国）
+
+# FOX Sports（美国）
+# FOX Sports 1（美国）
+# FOX Sports 2（美国）
+
+# TNT Sports 1（英国）
+# TNT Sports 2（英国）
+# TNT Sports 3（英国）
+
+# SuperSport（南非）
+# SuperSport Football（南非）
+# SuperSport Premier League（南非）
+
+# Sport TV 1（葡萄牙）
+# Sport TV 2（葡萄牙）
+# Sport TV 3（葡萄牙）
